@@ -24,6 +24,6 @@
 
 <h1>📚 Ground Rule</h1>
 <ul>
-<li><a href=''>Team Rule</a></li>
-<li><a href='https://github.com/FANMIX-Works/FANMIX-FE/wiki/%F0%9F%93%9A-Ground-Rule'>Branch/Commit Convention</a></li>
+<li><a href='https://github.com/FANMIX-Works/FANMIX-FE/wiki/Team-Rules'>Team Rule</a></li>
+<li><a href=''>Branch/Commit Convention</a></li>
 </ul>
